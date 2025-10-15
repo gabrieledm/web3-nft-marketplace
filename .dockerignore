@@ -1,0 +1,9 @@
+.env
+next-env.d.ts
+node_modules
+.idea
+.next
+.cache-synpress
+.devcontainer
+foundry
+marketplaceIndexer

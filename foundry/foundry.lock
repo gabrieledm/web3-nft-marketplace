@@ -1,0 +1,125 @@
+{
+  "../../../../03-advanced/01-advanced-foundry/01-erc20/lib/forge-std": {
+    "rev": "1eea5bae12ae557d589f9f0f0edae2faa47cb262"
+  },
+  "../../../../03-advanced/01-advanced-foundry/01-erc20/lib/openzeppelin-contracts": {
+    "rev": "acd4ff74de833399287ed6b31b4debf6b2b35527"
+  },
+  "../../../../03-advanced/01-advanced-foundry/02-erc721_NFT/lib/forge-std": {
+    "rev": "1eea5bae12ae557d589f9f0f0edae2faa47cb262"
+  },
+  "../../../../03-advanced/01-advanced-foundry/02-erc721_NFT/lib/foundry-devops": {
+    "rev": "47393d0a85ad9f6aa127ba2aed2bf9a7a7488bcf"
+  },
+  "../../../../03-advanced/01-advanced-foundry/02-erc721_NFT/lib/openzeppelin-contracts": {
+    "rev": "acd4ff74de833399287ed6b31b4debf6b2b35527"
+  },
+  "../../../../03-advanced/01-advanced-foundry/03-defi-protocol/lib/chainlink-brownie-contracts": {
+    "rev": "6e324d8ad9fbb5519186ad9f1eaf99704de4c915"
+  },
+  "../../../../03-advanced/01-advanced-foundry/03-defi-protocol/lib/forge-std": {
+    "rev": "1eea5bae12ae557d589f9f0f0edae2faa47cb262"
+  },
+  "../../../../03-advanced/01-advanced-foundry/03-defi-protocol/lib/foundry-devops": {
+    "rev": "47393d0a85ad9f6aa127ba2aed2bf9a7a7488bcf"
+  },
+  "../../../../03-advanced/01-advanced-foundry/03-defi-protocol/lib/openzeppelin-contracts": {
+    "rev": "acd4ff74de833399287ed6b31b4debf6b2b35527"
+  },
+  "../../../../03-advanced/01-advanced-foundry/04-cross-chain-rebase-token/lib/chainlink": {
+    "rev": "eaa03c3a8ceb71d3e469b077f60a578af2532fe5"
+  },
+  "../../../../03-advanced/01-advanced-foundry/04-cross-chain-rebase-token/lib/chainlink-local": {
+    "rev": "7d8b2f888e1f10c8841ccd9e0f4af0f5baf11dab"
+  },
+  "../../../../03-advanced/01-advanced-foundry/04-cross-chain-rebase-token/lib/forge-std": {
+    "rev": "3b20d60d14b343ee4f908cb8079495c07f5e8981"
+  },
+  "../../../../03-advanced/01-advanced-foundry/04-cross-chain-rebase-token/lib/openzeppelin-contracts": {
+    "rev": "acd4ff74de833399287ed6b31b4debf6b2b35527"
+  },
+  "../../../../03-advanced/01-advanced-foundry/05-airdrop-and-signatures/lib/forge-std": {
+    "rev": "3b20d60d14b343ee4f908cb8079495c07f5e8981"
+  },
+  "../../../../03-advanced/01-advanced-foundry/05-airdrop-and-signatures/lib/foundry-devops": {
+    "rev": "47393d0a85ad9f6aa127ba2aed2bf9a7a7488bcf"
+  },
+  "../../../../03-advanced/01-advanced-foundry/05-airdrop-and-signatures/lib/murky": {
+    "rev": "5feccd1253d7da820f7cccccdedf64471025455d"
+  },
+  "../../../../03-advanced/01-advanced-foundry/05-airdrop-and-signatures/lib/openzeppelin-contracts": {
+    "rev": "acd4ff74de833399287ed6b31b4debf6b2b35527"
+  },
+  "../../../../03-advanced/01-advanced-foundry/06-upgradeable-smart-contracts/lib/forge-std": {
+    "rev": "3b20d60d14b343ee4f908cb8079495c07f5e8981"
+  },
+  "../../../../03-advanced/01-advanced-foundry/06-upgradeable-smart-contracts/lib/foundry-devops": {
+    "rev": "47393d0a85ad9f6aa127ba2aed2bf9a7a7488bcf"
+  },
+  "../../../../03-advanced/01-advanced-foundry/06-upgradeable-smart-contracts/lib/openzeppelin-contracts": {
+    "rev": "e4f70216d759d8e6a64144a9e1f7bbeed78e7079"
+  },
+  "../../../../03-advanced/01-advanced-foundry/06-upgradeable-smart-contracts/lib/openzeppelin-contracts-upgradeable": {
+    "rev": "60b305a8f3ff0c7688f02ac470417b6bbf1c4d27"
+  },
+  "../../../../03-advanced/01-advanced-foundry/07-account-abstraction/lib/account-abstraction": {
+    "rev": "7af70c8993a6f42973f520ae0752386a5032abe7"
+  },
+  "../../../../03-advanced/01-advanced-foundry/07-account-abstraction/lib/forge-std": {
+    "rev": "77041d2ce690e692d6e03cc812b57d1ddaa4d505"
+  },
+  "../../../../03-advanced/01-advanced-foundry/07-account-abstraction/lib/foundry-era-contracts": {
+    "rev": "3f99de4a37b126c5cb0466067f37be0c932167b2"
+  },
+  "../../../../03-advanced/01-advanced-foundry/07-account-abstraction/lib/openzeppelin-contracts": {
+    "rev": "e4f70216d759d8e6a64144a9e1f7bbeed78e7079"
+  },
+  "../../../../03-advanced/01-advanced-foundry/08-dao/lib/forge-std": {
+    "rev": "77041d2ce690e692d6e03cc812b57d1ddaa4d505"
+  },
+  "../../../../03-advanced/01-advanced-foundry/08-dao/lib/openzeppelin-contracts": {
+    "rev": "e4f70216d759d8e6a64144a9e1f7bbeed78e7079"
+  },
+  "../../../01-foundry-fundamentals/01-foundry-simple-storage/lib/chainlink-brownie-contracts": {
+    "rev": "6e324d8ad9fbb5519186ad9f1eaf99704de4c915"
+  },
+  "../../../01-foundry-fundamentals/01-foundry-simple-storage/lib/forge-std": {
+    "rev": "8f24d6b04c92975e0795b5868aa0d783251cdeaa"
+  },
+  "../../../01-foundry-fundamentals/01-foundry-simple-storage/lib/foundry-devops": {
+    "rev": "47393d0a85ad9f6aa127ba2aed2bf9a7a7488bcf"
+  },
+  "../../../01-foundry-fundamentals/02-foundry-fund-me/lib/chainlink-brownie-contracts": {
+    "rev": "6e324d8ad9fbb5519186ad9f1eaf99704de4c915"
+  },
+  "../../../01-foundry-fundamentals/02-foundry-fund-me/lib/forge-std": {
+    "rev": "8f24d6b04c92975e0795b5868aa0d783251cdeaa"
+  },
+  "../../../01-foundry-fundamentals/02-foundry-fund-me/lib/foundry-devops": {
+    "rev": "47393d0a85ad9f6aa127ba2aed2bf9a7a7488bcf"
+  },
+  "../../../01-foundry-fundamentals/03-foundry-lottery/lib/chainlink-brownie-contracts": {
+    "rev": "12393bd475bd60c222ff12e75c0f68effe1bbaaf"
+  },
+  "../../../01-foundry-fundamentals/03-foundry-lottery/lib/forge-std": {
+    "rev": "1eea5bae12ae557d589f9f0f0edae2faa47cb262"
+  },
+  "../../../01-foundry-fundamentals/03-foundry-lottery/lib/foundry-devops": {
+    "rev": "47393d0a85ad9f6aa127ba2aed2bf9a7a7488bcf"
+  },
+  "../../../01-foundry-fundamentals/03-foundry-lottery/lib/solmate": {
+    "rev": "a9e3ea26a2dc73bfa87f0cb189687d029028e0c5"
+  },
+  "lib/forge-std": {
+    "tag": {
+      "name": "v1.9.6",
+      "rev": "3b20d60d14b343ee4f908cb8079495c07f5e8981"
+    }
+  },
+  "lib/openzeppelin-contracts": {
+    "tag": {
+      "name": "v5.2.0",
+      "rev": "acd4ff74de833399287ed6b31b4debf6b2b35527"
+    }
+  }
+}

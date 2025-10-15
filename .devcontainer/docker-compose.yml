@@ -1,0 +1,38 @@
+services:
+  devcontainer:
+    build:
+      context: .
+      dockerfile: 'Dockerfile'
+    platform: 'linux/amd64'
+    command: 'sleep infinity'
+    entrypoint: "/usr/local/bin/docker-entrypoint.sh"
+    # Required for Docker-in-Docker
+    privileged: true
+    ports:
+      - '${BIND_IP:-127.0.0.1}:${FORWARD_ANVIL_PORT:-8545}:8545' # Anvil
+      - '${BIND_IP:-127.0.0.1}:${FORWARD_APP_PORT:-3000}:3000' # Nextjs App
+      - '${BIND_IP:-127.0.0.1}:${FORWARD_RINDEXER_PORT:-3001}:3001' # Rindexer - GraphQL
+      - '${BIND_IP:-127.0.0.1}:${FORWARD_DB_PORT:-5432}:5432' # Rindexer - Database
+    environment:
+      # Disable TLS for Docker-in-Docker daemon
+      DOCKER_TLS_CERTDIR: ""
+      DATABASE_URL: 'postgresql://postgres:${DB_PASSWORD:-rindexer}@127.0.0.1:5432/postgres'
+    volumes:
+      - '../..:/workspaces:cached'
+      - devcontainer_docker_data:/var/lib/docker
+
+#  pgsql:
+#    image: 'postgres:16'
+#    network_mode: 'service:devcontainer'
+#    environment:
+#      POSTGRES_PASSWORD: '${DB_PASSWORD:-rindexer}'
+#    volumes:
+#      - 'pgsql:/var/lib/postgresql/data'
+#    healthcheck:
+#      test: ['CMD', 'pg_isready', '-q', '-d', '${DB_USER:-root}', '-U', '${DB_PASSWORD:-rindexer}']
+#      retries: '3'
+#      timeout: '5s'
+
+volumes:
+  devcontainer_docker_data:
+#  pgsql:

@@ -1,0 +1,46 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: "Dockerfile"
+    platform: "linux/amd64"
+    ports:
+      - "${BIND_IP:-127.0.0.1}:${FORWARD_APP_PORT:-3000}:3000" # Nextjs App
+    env_file: ./.env.local
+  rindexer:
+    build:
+      context: ./marketplaceIndexer
+      dockerfile: "Dockerfile"
+    platform: "linux/amd64"
+    command: ["rindexer", "start", "all"]
+    working_dir: "/home/rindexer/marketplaceIndexer"
+    volumes:
+      - "./marketplaceIndexer-docker:/home/rindexer/marketplaceIndexer"
+    ports:
+      - "${BIND_IP:-127.0.0.1}:${FORWARD_RINDEXER_PORT:-3001}:3001" # Rindexer - GraphQL
+    environment:
+      DATABASE_URL: "postgresql://postgres:${DB_PASSWORD:-rindexer}@postgresql:5432/postgres"
+    depends_on:
+      - anvil
+      - postgresql
+  anvil:
+    build:
+      context: ./foundry
+      dockerfile: "Dockerfile"
+    platform: "linux/amd64"
+    ports:
+      - "${BIND_IP:-127.0.0.1}:${FORWARD_ANVIL_PORT:-8545}:8545" # Anvil
+    volumes:
+      - "./foundry/marketplace-anvil.json:/home/anvil/marketplace-anvil.json"
+  postgresql:
+    image: postgres:16
+    shm_size: 1g
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "${BIND_IP:-127.0.0.1}:${FORWARD_DB_PORT:-5432}:5432" # Rindexer - Database
+    environment:
+      POSTGRES_PASSWORD: "${DB_PASSWORD:-rindexer}"
+
+volumes:
+  postgres_data:
